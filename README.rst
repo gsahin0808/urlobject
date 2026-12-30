@@ -1,8 +1,10 @@
-## Community-maintained fork
+Community-maintained fork
+-------------------------
 
-This repository is an independently maintained fork of [URLObject](https://github.com/zacharyvoase/urlobject), originally created by Zachary Voase. The upstream repository has been archived.
+This repository is an independently maintained fork of `URLObject <https://github.com/zacharyvoase/urlobject>`_, originally created by Zachary Voase. The upstream repository has been archived.
 
-Development continues in this fork with a focus on modern Python compatibility, automated testing, documentation improvements, and bug fixes. The original authorship and license are preserved.
+Development continues in this fork with a focus on maintenance, automated testing, documentation improvements, and bug fixes. The original authorship and licensing terms are preserved.
+
 
 URLObject 3
 ===========
